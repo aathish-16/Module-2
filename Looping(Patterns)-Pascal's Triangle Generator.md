@@ -27,9 +27,11 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+<img width="525" height="393" alt="m2 4" src="https://github.com/user-attachments/assets/e0604fe5-db74-4efb-932d-f8a1676e2cd9" />
 
 ## Sample Output
+<img width="462" height="251" alt="m2 4o" src="https://github.com/user-attachments/assets/fbf3e904-12f1-4dc4-bd4b-c44a035446d1" />
 
 ## Result
 
+Successfully wrote a  Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
