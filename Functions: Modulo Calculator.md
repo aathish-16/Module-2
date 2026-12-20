@@ -12,8 +12,10 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+<img width="501" height="285" alt="m 2" src="https://github.com/user-attachments/assets/53c183d1-ad18-4c06-a7ef-0b6f517878d7" />
 
 ## Output
+<img width="427" height="172" alt="m2 2o" src="https://github.com/user-attachments/assets/4cc48965-2066-4ad0-a127-fd353dcaefb0" />
 
 ## Result
+Successfully wrote a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
